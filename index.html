@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Marupaka Karthikesh - AI/ML Engineer Portfolio | Ayanokoji x Lelouch Theme">
+    <title>Karthikesh | The Silent Strategist</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Rajdhani:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Loading Screen -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-content">
+            <div class="loader-symbol">⚔</div>
+            <div class="loader-text">Choose Your Path...</div>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- ==================== SPLIT LANDING PAGE ==================== -->
+    <section class="landing-split" id="landingSplit">
+        <!-- Ayanokoji Side -->
+        <div class="split-side ayanokoji-side" id="ayanokojiSide">
+            <div class="split-overlay"></div>
+            <div class="split-content">
+                <div class="character-silhouette ayanokoji-silhouette">
+                    <svg viewBox="0 0 200 300" class="character-svg">
+                        <defs>
+                            <linearGradient id="ayanoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#2c3e50"/>
+                                <stop offset="100%" style="stop-color:#1a1a2e"/>
+                            </linearGradient>
+                        </defs>
+                        <ellipse cx="100" cy="60" rx="35" ry="40" fill="url(#ayanoGrad)"/>
+                        <path d="M60 100 Q100 80 140 100 L150 200 Q100 220 50 200 Z" fill="url(#ayanoGrad)"/>
+                        <rect x="65" y="200" width="25" height="80" fill="url(#ayanoGrad)"/>
+                        <rect x="110" y="200" width="25" height="80" fill="url(#ayanoGrad)"/>
+                    </svg>
+                </div>
+                <div class="character-quote">
+                    <span class="quote-mark">"</span>
+                    <h2 class="quote-text">Silence is Power</h2>
+                    <span class="quote-mark">"</span>
+                </div>
+                <p class="character-subtitle">The one who moves in shadows</p>
+                <div class="character-traits">
+                    <span class="trait">🧠 Logic</span>
+                    <span class="trait">🎯 Control</span>
+                    <span class="trait">🕶️ Hidden Strength</span>
+                </div>
+                <button class="enter-btn ayanokoji-btn" data-theme="ayanokoji">
+                    <span>Enter the Shadows</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+            <div class="split-particles" id="ayanokojiParticles"></div>
+        </div>
+
+        <!-- Divider -->
+        <div class="split-divider">
+            <div class="divider-line"></div>
+            <div class="divider-symbol">VS</div>
+            <div class="divider-line"></div>
+        </div>
+
+        <!-- Lelouch Side -->
+        <div class="split-side lelouch-side" id="lelouchSide">
+            <div class="split-overlay"></div>
+            <div class="split-content">
+                <div class="character-silhouette lelouch-silhouette">
+                    <svg viewBox="0 0 200 300" class="character-svg">
+                        <defs>
+                            <linearGradient id="lelouchGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#8b0000"/>
+                                <stop offset="100%" style="stop-color:#4a0080"/>
+                            </linearGradient>
+                        </defs>
+                        <ellipse cx="100" cy="60" rx="35" ry="40" fill="url(#lelouchGrad)"/>
+                        <path d="M50 100 Q100 70 150 100 L160 200 Q100 230 40 200 Z" fill="url(#lelouchGrad)"/>
+                        <path d="M40 120 L20 180 L50 170 Z" fill="url(#lelouchGrad)"/>
+                        <path d="M160 120 L180 180 L150 170 Z" fill="url(#lelouchGrad)"/>
+                        <rect x="65" y="200" width="25" height="80" fill="url(#lelouchGrad)"/>
+                        <rect x="110" y="200" width="25" height="80" fill="url(#lelouchGrad)"/>
+                    </svg>
+                </div>
+                <div class="character-quote">
+                    <span class="quote-mark">"</span>
+                    <h2 class="quote-text">Power Commands the World</h2>
+                    <span class="quote-mark">"</span>
+                </div>
+                <p class="character-subtitle">The one who reshapes destiny</p>
+                <div class="character-traits">
+                    <span class="trait">♟️ Strategy</span>
+                    <span class="trait">👑 Leadership</span>
+                    <span class="trait">🔥 Rebellion</span>
+                </div>
+                <button class="enter-btn lelouch-btn" data-theme="lelouch">
+                    <span>Seize Power</span>
+                    <i class="fas fa-crown"></i>
+                </button>
+            </div>
+            <div class="split-particles" id="lelouchParticles"></div>
+        </div>
+    </section>
+
+    <!-- ==================== MAIN PORTFOLIO ==================== -->
+    <main class="portfolio-main" id="portfolioMain">
+        <!-- Navigation -->
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <span class="logo-symbol ayanokoji-logo">◈</span>
+                    <span class="logo-symbol lelouch-logo" style="display:none;">♛</span>
+                    <span class="logo-text">Karthikesh</span>
+                </div>
+                <div class="nav-menu" id="navMenu">
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#comparison" class="nav-link">Compare</a>
+                    <a href="#quiz" class="nav-link">Quiz</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                <div class="nav-actions">
+                    <button class="theme-switch" id="themeSwitch" title="Switch Theme">
+                        <i class="fas fa-exchange-alt"></i>
+                    </button>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Particle Background -->
+        <div id="particles-js"></div>
+
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge ayanokoji-element">
+                        <span>🧠 The Mastermind</span>
+                    </div>
+                    <div class="hero-badge lelouch-element" style="display:none;">
+                        <span>👑 The Emperor</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="title-greeting">I am</span>
+                        <span class="title-name">Karthikesh</span>
+                    </h1>
+                    
+                    <div class="hero-subtitle">
+                        <span class="typing-text"></span>
+                        <span class="cursor-blink">|</span>
+                    </div>
+                    
+                    <p class="hero-philosophy ayanokoji-element">
+                        "True strength lies not in showing power, but in concealing it until the perfect moment."
+                    </p>
+                    <p class="hero-philosophy lelouch-element" style="display:none;">
+                        "The only ones who should kill are those who are prepared to be killed!"
+                    </p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span class="ayanokoji-element">Analyze My Work</span>
+                            <span class="lelouch-element" style="display:none;">Witness My Power</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Connect</span>
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://github.com/Techtitan-techy" class="social-link" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/m-karthikesh-111222abc/" class="social-link" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://www.geeksforgeeks.org/user/karthikesh/" class="social-link" target="_blank">
+                            <i class="fas fa-code"></i>
+                        </a>
+                        <a href="https://www.codechef.com/users/stud_olive_81" class="social-link" target="_blank">
+                            <i class="fas fa-trophy"></i>
+                        </a>
+                        <a href="mailto:karthikesh04.m@gmail.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="visual-frame">
+                        <div class="geass-symbol ayanokoji-element">
+                            <svg viewBox="0 0 200 200">
+                                <circle cx="100" cy="100" r="80" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="100" cy="100" r="60" fill="none" stroke="currentColor" stroke-width="1"/>
+                                <circle cx="100" cy="100" r="40" fill="none" stroke="currentColor" stroke-width="1"/>
+                                <text x="100" y="115" font-size="50" text-anchor="middle" fill="currentColor">🧠</text>
+                            </svg>
+                        </div>
+                        <div class="geass-symbol lelouch-element" style="display:none;">
+                            <svg viewBox="0 0 200 200">
+                                <circle cx="100" cy="100" r="80" fill="none" stroke="currentColor" stroke-width="3"/>
+                                <polygon points="100,20 120,80 180,80 130,120 150,180 100,140 50,180 70,120 20,80 80,80" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="100" cy="100" r="30" fill="currentColor"/>
+                                <circle cx="100" cy="100" r="15" fill="var(--bg-primary)"/>
+                            </svg>
+                        </div>
+                        <div class="floating-elements">
+                            <span class="float-item">⚡</span>
+                            <span class="float-item">✨</span>
+                            <span class="float-item">💫</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <div class="scroll-text">Scroll to Explore</div>
+                <div class="scroll-arrow">
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge ayanokoji-element">🎯 Strategic Profile</span>
+                    <span class="section-badge lelouch-element" style="display:none;">👑 The Strategist</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-visual">
+                        <div class="about-frame">
+                            <div class="frame-corner corner-tl"></div>
+                            <div class="frame-corner corner-tr"></div>
+                            <div class="frame-corner corner-bl"></div>
+                            <div class="frame-corner corner-br"></div>
+                            <div class="about-avatar">
+                                <div class="avatar-symbol">🎯</div>
+                            </div>
+                        </div>
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <span class="stat-value" data-count="6">0</span>
+                                <span class="stat-label">Projects</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-value" data-count="160">0</span>
+                                <span class="stat-label">DSA Solved</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-value" data-count="96">0</span>
+                                <span class="stat-label">% Accuracy</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-text">
+                        <h3 class="about-subtitle ayanokoji-element">
+                            The Silent Operator
+                        </h3>
+                        <h3 class="about-subtitle lelouch-element" style="display:none;">
+                            The Revolutionary Mind
+                        </h3>
+                        
+                        <p class="about-description">
+                            <strong>Marupaka Karthikesh</strong> — B.Tech Computer Science (AI & ML) at Institute of Aeronautical Engineering, Hyderabad. CGPA: <strong>8.4</strong>
+                        </p>
+                        
+                        <p class="about-description ayanokoji-element">
+                            Like Ayanokoji, I operate behind the scenes, building powerful AI systems and algorithms that achieve results without seeking the spotlight. My hybrid NLP architecture achieved <strong>96.4% accuracy</strong> — precision through calculated moves.
+                        </p>
+                        <p class="about-description lelouch-element" style="display:none;">
+                            Like Lelouch, I command technology to reshape possibilities. From AI sentiment analysis to full-stack applications, I strategize and execute with precision. <strong>96.4% accuracy</strong> isn't luck — it's calculated conquest.
+                        </p>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <i class="fas fa-brain"></i>
+                                <span>AI/ML Engineering</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-code"></i>
+                                <span>Full Stack Development</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-robot"></i>
+                                <span>NLP & Transformers</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-chess"></i>
+                                <span>Problem Solving</span>
+                            </div>
+                        </div>
+                        
+                        <div class="education-badge">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <strong>Expected Graduation: 2028</strong>
+                                <span>Institute of Aeronautical Engineering</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge ayanokoji-element">📊 Arsenal</span>
+                    <span class="section-badge lelouch-element" style="display:none;">⚔️ Weapons</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="skills-categories">
+                    <div class="skill-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-brain"></i> AI / ML
+                        </h3>
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fab fa-python"></i></div>
+                                <h4>Python</h4>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-fire"></i></div>
+                                <h4>PyTorch</h4>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-robot"></i></div>
+                                <h4>NLP / Transformers</h4>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="88"></div></div>
+                                <span class="skill-level">88%</span>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
+                                <h4>Scikit-learn</h4>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="82"></div></div>
+                                <span class="skill-level">82%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-laptop-code"></i> Web Development
+                        </h3>
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fab fa-react"></i></div>
+                                <h4>React.js</h4>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="87"></div></div>
+                                <span class="skill-level">87%</span>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+                                <h4>Node.js</h4>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="82"></div></div>
+                                <span class="skill-level">82%</span>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fab fa-js"></i></div>
+                                <h4>JavaScript</h4>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-database"></i></div>
+                                <h4>REST APIs</h4>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div>
+                                <span class="skill-level">80%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-tools"></i> Tools & Languages
+                        </h3>
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fab fa-java"></i></div>
+                                <h4>Java</h4>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                                <h4>Git & GitHub</h4>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="88"></div></div>
+                                <span class="skill-level">88%</span>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-cubes"></i></div>
+                                <h4>Data Structures</h4>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i class="fas fa-cogs"></i></div>
+                                <h4>Algorithms</h4>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="83"></div></div>
+                                <span class="skill-level">83%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge ayanokoji-element">🎯 Operations</span>
+                    <span class="section-badge lelouch-element" style="display:none;">⚔️ Conquests</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="projects-grid">
+                    <div class="project-card featured">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://huggingface.co/spaces/Karthikesh123/sentiment-analysis" class="project-link" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="https://github.com/Techtitan-techy" class="project-link" target="_blank"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <div class="project-bg">
+                                <span class="project-emoji">🧠</span>
+                            </div>
+                            <div class="project-badge">Featured</div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="tag">RoBERTa</span>
+                                <span class="tag">VADER</span>
+                                <span class="tag">NLP</span>
+                            </div>
+                            <h3 class="project-title">Hybrid Sentiment Analysis</h3>
+                            <p class="project-description">
+                                Engineered a hybrid NLP architecture with RoBERTa + VADER ensemble achieving <strong>96.4% accuracy</strong>. Includes Telegram bot for real-time analysis.
+                            </p>
+                            <div class="project-stats">
+                                <span><i class="fas fa-chart-line"></i> 96.4% Accuracy</span>
+                                <span><i class="fas fa-bolt"></i> ~10ms Inference</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://huggingface.co/spaces/Karthikesh123/sentiment-analysis" class="project-btn primary" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i> View Live
+                                </a>
+                                <a href="https://github.com/Techtitan-techy" class="project-btn secondary" target="_blank">
+                                    <i class="fab fa-github"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://aicroplink.netlify.app/" class="project-link" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="https://github.com/Techtitan-techy" class="project-link" target="_blank"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <div class="project-bg green">
+                                <span class="project-emoji">🌾</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">ML</span>
+                            </div>
+                            <h3 class="project-title">Crop Yield Prediction</h3>
+                            <p class="project-description">
+                                Full-stack prediction app with React, Node.js, Supabase & Python ML model. Secure APIs and modular UI design.
+                            </p>
+                            <div class="project-actions">
+                                <a href="https://aicroplink.netlify.app/" class="project-btn primary" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i> View Live
+                                </a>
+                                <a href="https://github.com/Techtitan-techy" class="project-btn secondary" target="_blank">
+                                    <i class="fab fa-github"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://karthikeshportfolio.netlify.app/" class="project-link" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="https://github.com/Techtitan-techy" class="project-link" target="_blank"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <div class="project-bg purple">
+                                <span class="project-emoji">💼</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Vite</span>
+                                <span class="tag">Tailwind</span>
+                            </div>
+                            <h3 class="project-title">Portfolio Website</h3>
+                            <p class="project-note" style="font-size: 0.75rem; color: var(--primary); margin-top: 0.25rem;">
+                                <i class="fas fa-star"></i> Built without AI
+                            </p>
+                            <p class="project-description">
+                                Responsive dark-themed portfolio with 95+ Lighthouse score. Reusable components and optimized performance.
+                            </p>
+                            <div class="project-actions">
+                                <a href="https://karthikeshportfolio.netlify.app/" class="project-btn primary" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i> View Live
+                                </a>
+                                <a href="https://github.com/Techtitan-techy" class="project-btn secondary" target="_blank">
+                                    <i class="fab fa-github"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://api-abuse-detection.onrender.com/dashboard" class="project-link" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="https://github.com/Techtitan-techy" class="project-link" target="_blank"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <div class="project-bg pink">
+                                <span class="project-emoji">🛡️</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Security</span>
+                                <span class="tag">API</span>
+                            </div>
+                            <h3 class="project-title">API Abuse Detection</h3>
+                            <p class="project-description">
+                                Security dashboard for detecting and preventing API abuse patterns with real-time monitoring and analytics.
+                            </p>
+                            <div class="project-actions">
+                                <a href="https://api-abuse-detection.onrender.com/dashboard" class="project-btn primary" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i> View Live
+                                </a>
+                                <a href="https://github.com/Techtitan-techy" class="project-btn secondary" target="_blank">
+                                    <i class="fab fa-github"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 
+        
+        <section class="comparison section" id="comparison">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">⚔️ The Debate</span>
+                    <h2 class="section-title">Ayanokoji vs Lelouch</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="comparison-intro">
+                    <p>"Koji = perfect individual strategy | Lelouch = large-scale leadership"</p>
+                </div>
+                
+                <div class="comparison-grid">
+                    <div class="compare-item">
+                        <h3 class="compare-category">🧠 Intelligence</h3>
+                        <div class="compare-bars">
+                            <div class="compare-bar ayanokoji-bar">
+                                <span class="bar-label">Ayanokoji</span>
+                                <div class="bar-fill" data-value="95"></div>
+                                <span class="bar-value">95</span>
+                            </div>
+                            <div class="compare-bar lelouch-bar">
+                                <span class="bar-label">Lelouch</span>
+                                <div class="bar-fill" data-value="92"></div>
+                                <span class="bar-value">92</span>
+                            </div>
+                        </div>
+                        <button class="winner-toggle" data-category="intelligence">
+                            <span class="winner-text">Winner: Ayanokoji</span>
+                            <i class="fas fa-exchange-alt"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="compare-item">
+                        <h3 class="compare-category">🎭 Manipulation</h3>
+                        <div class="compare-bars">
+                            <div class="compare-bar ayanokoji-bar">
+                                <span class="bar-label">Ayanokoji</span>
+                                <div class="bar-fill" data-value="98"></div>
+                                <span class="bar-value">98</span>
+                            </div>
+                            <div class="compare-bar lelouch-bar">
+                                <span class="bar-label">Lelouch</span>
+                                <div class="bar-fill" data-value="88"></div>
+                                <span class="bar-value">88</span>
+                            </div>
+                        </div>
+                        <button class="winner-toggle" data-category="manipulation">
+                            <span class="winner-text">Winner: Ayanokoji</span>
+                            <i class="fas fa-exchange-alt"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="compare-item">
+                        <h3 class="compare-category">♟️ Strategy</h3>
+                        <div class="compare-bars">
+                            <div class="compare-bar ayanokoji-bar">
+                                <span class="bar-label">Ayanokoji</span>
+                                <div class="bar-fill" data-value="93"></div>
+                                <span class="bar-value">93</span>
+                            </div>
+                            <div class="compare-bar lelouch-bar">
+                                <span class="bar-label">Lelouch</span>
+                                <div class="bar-fill" data-value="96"></div>
+                                <span class="bar-value">96</span>
+                            </div>
+                        </div>
+                        <button class="winner-toggle" data-category="strategy">
+                            <span class="winner-text">Winner: Lelouch</span>
+                            <i class="fas fa-exchange-alt"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="compare-item">
+                        <h3 class="compare-category">👑 Leadership</h3>
+                        <div class="compare-bars">
+                            <div class="compare-bar ayanokoji-bar">
+                                <span class="bar-label">Ayanokoji</span>
+                                <div class="bar-fill" data-value="75"></div>
+                                <span class="bar-value">75</span>
+                            </div>
+                            <div class="compare-bar lelouch-bar">
+                                <span class="bar-label">Lelouch</span>
+                                <div class="bar-fill" data-value="99"></div>
+                                <span class="bar-value">99</span>
+                            </div>
+                        </div>
+                        <button class="winner-toggle" data-category="leadership">
+                            <span class="winner-text">Winner: Lelouch</span>
+                            <i class="fas fa-exchange-alt"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="comparison-summary">
+                    <div class="summary-card ayanokoji-summary">
+                        <h4>🧠 Ayanokoji Style</h4>
+                        <p>Individual excellence, hidden power, puppeteer from shadows</p>
+                    </div>
+                    <div class="summary-card lelouch-summary">
+                        <h4>👑 Lelouch Style</h4>
+                        <p>Commanding presence, revolutionary vision, sacrifice for the greater good</p>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Quiz Section -->
+        <section class="quiz section" id="quiz">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">🎮 Personality Test</span>
+                    <h2 class="section-title">Who Are You?</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="quiz-container" id="quizContainer">
+                    <div class="quiz-intro" id="quizIntro">
+                        <div class="quiz-visual">
+                            <div class="quiz-character ayanokoji-char">🧠</div>
+                            <div class="quiz-vs">VS</div>
+                            <div class="quiz-character lelouch-char">👑</div>
+                        </div>
+                        <h3>Discover Your Strategic Personality</h3>
+                        <p>Answer 5 questions to find out if you're more like Ayanokoji or Lelouch</p>
+                        <button class="btn btn-primary" id="startQuiz">
+                            <span>Begin Test</span>
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="quiz-questions" id="quizQuestions" style="display: none;">
+                        <div class="quiz-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="quizProgress"></div>
+                            </div>
+                            <span class="progress-text" id="progressText">Question 1/5</span>
+                        </div>
+                        
+                        <div class="question-card" id="questionCard">
+                            <h3 class="question-text" id="questionText"></h3>
+                            <div class="answer-options" id="answerOptions"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-result" id="quizResult" style="display: none;">
+                        <div class="result-visual" id="resultVisual"></div>
+                        <h3 class="result-title" id="resultTitle"></h3>
+                        <p class="result-description" id="resultDescription"></p>
+                        <div class="result-traits" id="resultTraits"></div>
+                        <button class="btn btn-secondary" id="retakeQuiz">
+                            <span>Retake Quiz</span>
+                            <i class="fas fa-redo"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge ayanokoji-element">📡 Establish Connection</span>
+                    <span class="section-badge lelouch-element" style="display:none;">⚔️ Join Forces</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3 class="contact-subtitle ayanokoji-element">Let's collaborate strategically</h3>
+                        <h3 class="contact-subtitle lelouch-element" style="display:none;">Alliance Request</h3>
+                        
+                        <p class="contact-description">
+                            Open for internships, collaborations, and challenging projects. Let's create something powerful together.
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                                <div class="contact-text">
+                                    <h4>Email</h4>
+                                    <a href="mailto:karthikesh04.m@gmail.com">karthikesh04.m@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                                <div class="contact-text">
+                                    <h4>Phone</h4>
+                                    <a href="tel:+918500617904">+91 8500617904</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div class="contact-text">
+                                    <h4>Location</h4>
+                                    <p>Hyderabad, Telangana, India</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-socials">
+                            <a href="https://github.com/Techtitan-techy" class="contact-social" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/m-karthikesh-111222abc/" class="contact-social" target="_blank">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://www.geeksforgeeks.org/user/karthikesh/" class="contact-social" target="_blank">
+                                <i class="fas fa-code"></i>
+                            </a>
+                            <a href="https://www.codechef.com/users/stud_olive_81" class="contact-social" target="_blank">
+                                <i class="fas fa-trophy"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder=" " required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder=" " required>
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder=" " required>
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span class="ayanokoji-element">Send Message</span>
+                            <span class="lelouch-element" style="display:none;">Issue Command</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-quote ayanokoji-element">
+                        "Those who live in darkness will eventually find light."
+                    </div>
+                    <div class="footer-quote lelouch-element" style="display:none;">
+                        "The world cannot be changed with pretty words alone."
+                    </div>
+                    <p class="footer-text">
+                        Designed & Built by <strong>Marupaka Karthikesh</strong>
+                    </p>
+                    <p class="footer-copyright">© 2026 All rights reserved</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Scroll to Top -->
+        <button class="scroll-top" id="scrollTop">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
